@@ -143,6 +143,14 @@ No frontend, cada área tem um **hook** próprio (`useEstoque`, `useDoacao`, `us
 <!-- Adicione aqui prints do sistema. Sugestão: Login, Estoque (aba de totais), Solicitações (fila de entregas), Movimentações e Relatórios.
 ![Estoque](docs/estoque.png)
 -->
+<img width="1600" height="803" alt="1" src="https://github.com/user-attachments/assets/266584cf-7e89-484d-953c-3e255fb1eca9" />
+<img width="1600" height="802" alt="2" src="https://github.com/user-attachments/assets/1b1aacc8-7405-4117-aea4-c8a6255670f4" />
+<img width="1600" height="802" alt="3" src="https://github.com/user-attachments/assets/b91d89c5-f501-4cdd-a3e3-365108ce6c8c" />
+<img width="1600" height="801" alt="4" src="https://github.com/user-attachments/assets/91bcdec5-8451-4303-9cee-cf08b8e3a674" />
+<img width="1600" height="801" alt="5" src="https://github.com/user-attachments/assets/bbf71eac-3df9-4e09-86a8-029a1f845215" />
+<img width="1600" height="799" alt="6" src="https://github.com/user-attachments/assets/379975b7-83a7-4abb-8718-5ef50b9dc150" />
+<img width="1600" height="801" alt="7" src="https://github.com/user-attachments/assets/cd2247f6-9637-41a2-b919-a2a0f70e5df4" />
+<img width="1600" height="800" alt="8" src="https://github.com/user-attachments/assets/5930e2e1-3037-45b3-9215-d34e978e9acc" />
 
 ---
 
